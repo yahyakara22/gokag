@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+out/
+out_real/plan.json

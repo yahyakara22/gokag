@@ -1,0 +1,353 @@
+{
+  "senaryo": "Hatay pilotu (6 Şubat 2023 modeli)",
+  "hatay": {
+    "nufus": 2080560,
+    "istasyon": 300,
+    "coken": 241,
+    "coken_oran_pct": 80.3,
+    "hizmetsiz_nufus": 1085640
+  },
+  "ucak": {
+    "rezervli_h": 3.17,
+    "yorunge_basina_ucak": 2,
+    "gorevde_kalma_h": 2.67
+  },
+  "kapsama_yaricapi_km": 2.8,
+  "plan": {
+    "yorunge": 10,
+    "toplam_ucak": 20,
+    "sinyal_altindaki_nufus": 616515,
+    "hizmetsiz_nufusun_yuzdesi": 56.8,
+    "es_zamanli_kullanici": 1500,
+    "saatte_ulasilabilen_kisi": 30000
+  },
+  "hedefler": {
+    "%50": {
+      "yorunge": 7,
+      "ucak": 14
+    },
+    "%70": {
+      "yorunge": 21,
+      "ucak": 42
+    },
+    "%80": {
+      "yorunge": 33,
+      "ucak": 66
+    },
+    "%90": "40 yörüngede ulaşılamadı"
+  },
+  "tarama": [
+    {
+      "yorunge": 1,
+      "ucak": 2,
+      "sinyal_pct": 18.6
+    },
+    {
+      "yorunge": 2,
+      "ucak": 4,
+      "sinyal_pct": 26.2
+    },
+    {
+      "yorunge": 3,
+      "ucak": 6,
+      "sinyal_pct": 33.2
+    },
+    {
+      "yorunge": 4,
+      "ucak": 8,
+      "sinyal_pct": 38.5
+    },
+    {
+      "yorunge": 5,
+      "ucak": 10,
+      "sinyal_pct": 43.4
+    },
+    {
+      "yorunge": 6,
+      "ucak": 12,
+      "sinyal_pct": 48.1
+    },
+    {
+      "yorunge": 7,
+      "ucak": 14,
+      "sinyal_pct": 50.4
+    },
+    {
+      "yorunge": 8,
+      "ucak": 16,
+      "sinyal_pct": 52.6
+    },
+    {
+      "yorunge": 9,
+      "ucak": 18,
+      "sinyal_pct": 54.7
+    },
+    {
+      "yorunge": 10,
+      "ucak": 20,
+      "sinyal_pct": 56.8
+    },
+    {
+      "yorunge": 11,
+      "ucak": 22,
+      "sinyal_pct": 58.7
+    },
+    {
+      "yorunge": 12,
+      "ucak": 24,
+      "sinyal_pct": 60.1
+    },
+    {
+      "yorunge": 13,
+      "ucak": 26,
+      "sinyal_pct": 61.5
+    },
+    {
+      "yorunge": 14,
+      "ucak": 28,
+      "sinyal_pct": 62.8
+    },
+    {
+      "yorunge": 15,
+      "ucak": 30,
+      "sinyal_pct": 64.1
+    },
+    {
+      "yorunge": 16,
+      "ucak": 32,
+      "sinyal_pct": 65.3
+    },
+    {
+      "yorunge": 17,
+      "ucak": 34,
+      "sinyal_pct": 66.5
+    },
+    {
+      "yorunge": 18,
+      "ucak": 36,
+      "sinyal_pct": 67.7
+    },
+    {
+      "yorunge": 19,
+      "ucak": 38,
+      "sinyal_pct": 68.8
+    },
+    {
+      "yorunge": 20,
+      "ucak": 40,
+      "sinyal_pct": 70.0
+    },
+    {
+      "yorunge": 21,
+      "ucak": 42,
+      "sinyal_pct": 71.1
+    },
+    {
+      "yorunge": 22,
+      "ucak": 44,
+      "sinyal_pct": 72.1
+    },
+    {
+      "yorunge": 23,
+      "ucak": 46,
+      "sinyal_pct": 73.1
+    },
+    {
+      "yorunge": 24,
+      "ucak": 48,
+      "sinyal_pct": 74.0
+    },
+    {
+      "yorunge": 25,
+      "ucak": 50,
+      "sinyal_pct": 74.8
+    },
+    {
+      "yorunge": 26,
+      "ucak": 52,
+      "sinyal_pct": 75.6
+    },
+    {
+      "yorunge": 27,
+      "ucak": 54,
+      "sinyal_pct": 76.4
+    },
+    {
+      "yorunge": 28,
+      "ucak": 56,
+      "sinyal_pct": 77.2
+    },
+    {
+      "yorunge": 29,
+      "ucak": 58,
+      "sinyal_pct": 77.9
+    },
+    {
+      "yorunge": 30,
+      "ucak": 60,
+      "sinyal_pct": 78.5
+    },
+    {
+      "yorunge": 31,
+      "ucak": 62,
+      "sinyal_pct": 79.2
+    },
+    {
+      "yorunge": 32,
+      "ucak": 64,
+      "sinyal_pct": 79.7
+    },
+    {
+      "yorunge": 33,
+      "ucak": 66,
+      "sinyal_pct": 80.3
+    },
+    {
+      "yorunge": 34,
+      "ucak": 68,
+      "sinyal_pct": 80.9
+    },
+    {
+      "yorunge": 35,
+      "ucak": 70,
+      "sinyal_pct": 81.4
+    },
+    {
+      "yorunge": 36,
+      "ucak": 72,
+      "sinyal_pct": 82.0
+    },
+    {
+      "yorunge": 37,
+      "ucak": 74,
+      "sinyal_pct": 82.5
+    },
+    {
+      "yorunge": 38,
+      "ucak": 76,
+      "sinyal_pct": 83.0
+    },
+    {
+      "yorunge": 39,
+      "ucak": 78,
+      "sinyal_pct": 83.4
+    },
+    {
+      "yorunge": 40,
+      "ucak": 80,
+      "sinyal_pct": 83.8
+    }
+  ],
+  "yorungeler": [
+    {
+      "ix": 113,
+      "iy": 46,
+      "x": 83.64,
+      "y": 42.85,
+      "served_users": 150.0,
+      "demand_in_circle": 10091.94,
+      "lon": 36.15,
+      "lat": 36.19,
+      "yakin": "Defne"
+    },
+    {
+      "ix": 118,
+      "iy": 49,
+      "x": 87.33,
+      "y": 45.61,
+      "served_users": 150.0,
+      "demand_in_circle": 4632.71,
+      "lon": 36.19,
+      "lat": 36.21,
+      "yakin": "Antakya"
+    },
+    {
+      "ix": 94,
+      "iy": 31,
+      "x": 69.64,
+      "y": 29.02,
+      "served_users": 150.0,
+      "demand_in_circle": 3824.89,
+      "lon": 35.99,
+      "lat": 36.06,
+      "yakin": "Samandağ"
+    },
+    {
+      "ix": 121,
+      "iy": 110,
+      "x": 89.54,
+      "y": 101.82,
+      "served_users": 150.0,
+      "demand_in_circle": 2838.43,
+      "lon": 36.21,
+      "lat": 36.72,
+      "yakin": "Payas"
+    },
+    {
+      "ix": 165,
+      "iy": 51,
+      "x": 121.97,
+      "y": 47.45,
+      "served_users": 150.0,
+      "demand_in_circle": 2650.22,
+      "lon": 36.58,
+      "lat": 36.23,
+      "yakin": "Reyhanlı"
+    },
+    {
+      "ix": 113,
+      "iy": 41,
+      "x": 83.64,
+      "y": 38.24,
+      "served_users": 150.0,
+      "demand_in_circle": 3223.86,
+      "lon": 36.15,
+      "lat": 36.15,
+      "yakin": "Defne"
+    },
+    {
+      "ix": 119,
+      "iy": 58,
+      "x": 88.07,
+      "y": 53.9,
+      "served_users": 150.0,
+      "demand_in_circle": 1244.25,
+      "lon": 36.2,
+      "lat": 36.29,
+      "yakin": "Antakya"
+    },
+    {
+      "ix": 86,
+      "iy": 70,
+      "x": 63.75,
+      "y": 64.96,
+      "served_users": 150.0,
+      "demand_in_circle": 1183.3,
+      "lon": 35.92,
+      "lat": 36.39,
+      "yakin": "Arsuz"
+    },
+    {
+      "ix": 140,
+      "iy": 82,
+      "x": 103.54,
+      "y": 76.02,
+      "served_users": 150.0,
+      "demand_in_circle": 1180.56,
+      "lon": 36.37,
+      "lat": 36.49,
+      "yakin": "Kırıkhan"
+    },
+    {
+      "ix": 115,
+      "iy": 83,
+      "x": 85.12,
+      "y": 76.94,
+      "served_users": 150.0,
+      "demand_in_circle": 1118.36,
+      "lon": 36.16,
+      "lat": 36.5,
+      "yakin": "İskenderun"
+    }
+  ]
+}
