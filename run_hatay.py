@@ -1,4 +1,4 @@
-"""GÖKAĞ pilot senaryosu: yalnızca Hatay. Bölge modeli (istasyonlar, arıza kalibrasyonu) aynen kurulur,
+"""GOKAG pilot senaryosu: yalnızca Hatay. Bölge modeli (istasyonlar, arıza kalibrasyonu) aynen kurulur,
 talep ve yerleşim Hatay'ın yaklaşık sınır kutusuyla sınırlanır."""
 import json, math, argparse
 from pathlib import Path
@@ -108,7 +108,7 @@ ax.plot([], [], "^", c="#1f77b4", label=f"İHA yörüngesi (R={R:.1f} km)")
 ax.fill([], [], c="#d62728", alpha=.35, label="depremle hizmetsiz kalan yerleşim")
 ax.set_xlim(x0 - 3, x1 + 3); ax.set_ylim(y0 - 3, y1 + 3); ax.set_aspect("equal")
 ax.set_xlabel("doğu (km)"); ax.set_ylabel("kuzey (km)")
-ax.set_title(f"GÖKAĞ – Hatay pilotu: {len(stations)} yörünge, {n_ac*len(stations)} uçak\n"
+ax.set_title(f"GOKAG – Hatay pilotu: {len(stations)} yörünge, {n_ac*len(stations)} uçak\n"
              f"hizmetsiz nüfusun %{kpi['plan']['hizmetsiz_nufusun_yuzdesi']}'i İHA sinyali altında")
 ax.legend(loc="lower right", fontsize=7, framealpha=.9)
 fig.tight_layout(); fig.savefig(out / "harita.png", dpi=150); plt.close(fig)

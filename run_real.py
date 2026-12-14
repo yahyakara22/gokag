@@ -1,4 +1,4 @@
-"""GÖKAĞ: 2023 Kahramanmaraş depremleri bölgesinde gerçek nüfus verisiyle görev planı."""
+"""GOKAG: 2023 Kahramanmaraş depremleri bölgesinde gerçek nüfus verisiyle görev planı."""
 import json, math, argparse
 from pathlib import Path
 import numpy as np
@@ -87,7 +87,7 @@ for c, (lo_, la_) in real.CITIES.items():
 ax.plot([], [], "o", mfc="none", mec="#1f77b4", label=f"İHA yörüngesi (R={R:.1f} km)")
 ax.fill([], [], c="#d62728", alpha=.35, label="hizmetsiz yerleşim")
 ax.set_xlabel("doğu (km)"); ax.set_ylabel("kuzey (km)"); ax.set_aspect("equal")
-ax.set_title(f"GÖKAĞ – 6 Şubat 2023 senaryosu: {len(stations)} yörünge, {n_ac*len(stations)} uçak")
+ax.set_title(f"GOKAG – 6 Şubat 2023 senaryosu: {len(stations)} yörünge, {n_ac*len(stations)} uçak")
 ax.legend(loc="upper left", fontsize=7, framealpha=.9)
 fig.colorbar(im, ax=ax, label="log10 nüfus yoğunluğu (kişi/km²)", shrink=.7)
 fig.tight_layout(); fig.savefig(out / "harita.png", dpi=150); plt.close(fig)

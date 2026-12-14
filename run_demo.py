@@ -1,4 +1,4 @@
-"""GÖKAĞ MVP demo: sentetik deprem senaryosunda İHA filosu görev planı."""
+"""GOKAG MVP demo: sentetik deprem senaryosunda İHA filosu görev planı."""
 import json, math, argparse
 from pathlib import Path
 import numpy as np
@@ -65,7 +65,7 @@ ax.plot(*sc.epicenter, "*", c="orange", ms=16, mec="k", label="merkez üssü")
 ax.plot([], [], "^", c="#1f77b4", label=f"İHA yörüngesi (R={R:.1f} km)")
 ax.fill([], [], c="#d62728", alpha=0.35, label="hizmetsiz bölge")
 ax.set_xlabel("x (km)"); ax.set_ylabel("y (km)")
-ax.set_title(f"GÖKAĞ görev planı: {len(rows)} yörünge, {total_ac} uçak")
+ax.set_title(f"GOKAG görev planı: {len(rows)} yörünge, {total_ac} uçak")
 ax.legend(loc="lower right", fontsize=8)
 fig.colorbar(im, ax=ax, label="log10 nüfus yoğunluğu (kişi/km²)", shrink=0.8)
 fig.tight_layout(); fig.savefig(out / "harita.png", dpi=150); plt.close(fig)

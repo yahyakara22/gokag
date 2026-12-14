@@ -1,4 +1,4 @@
-# GÖKAĞ: Afet sonrası geçici şebeke için İHA filosu görev planlayıcısı (MVP)
+# GOKAG: Afet sonrası geçici şebeke için İHA filosu görev planlayıcısı (MVP)
 
 Sabit kanatlı, yazılım tabanlı LTE baz istasyonu taşıyan İHA'lardan oluşan bir filonun
 afet bölgesinde nereye, kaç uçakla ve hangi düzende konuşlanacağını hesaplar.
